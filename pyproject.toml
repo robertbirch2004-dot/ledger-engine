@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledger-engine"
+version = "0.1.0"
+description = "Append-only double-entry ledger with integer-cent money and bank reconciliation"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Robert Birch" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ledger_engine"]
